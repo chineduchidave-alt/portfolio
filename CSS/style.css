@@ -1,0 +1,275 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #0F172A;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    line-height: 1.2;
+}
+.header{
+    display: flex;
+    color: white;
+    background-color: #0F172A;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+.nav{
+    position: fixed;
+    background-color: rgb(90, 36, 35);
+    border-radius: 15px;
+    left: 800px;
+    display: flex;
+    gap: 20px;
+    color: white;
+    text-decoration: none;
+    margin-left: auto;
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 18px;
+}
+.nav a:hover {
+    color: blue;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+}
+.home:active{
+    background-color: blueviolet;
+    border-radius: 15px;
+}
+.header span{
+    color: blue;
+}
+#home{
+    display: flex;
+    flex-direction: row;
+   background-color: #0F172A;
+   color: white;
+   font-family: 'Poppins', sans-serif;
+   padding: 30px;
+}
+#home h1{
+    position: relative;
+    font-size: 40px;
+    padding-top: 30px;
+    right: 90px;
+}
+#home span{
+    color: blue;
+}
+hr{
+    border: 1px solid #0F172A;
+}
+#home h4{
+    position: relative;
+    font-size: 20px;
+    padding-top: 80px;
+    right: 365px;
+}
+#home p{
+    position: relative;
+    font-size: 17px;
+    padding-top: 110px;
+    right: 610px;
+    line-height: 1.5;
+}
+.profile{
+    position: relative;
+    left: 800px;
+    bottom: 200px;
+}
+.btn{
+    position: relative;
+    background-color: #25aceb;
+    color: white;
+    padding: 10px 20px;
+    bottom: 290px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    right: 390px;
+    transition: 1.2s;
+}
+.btn:hover{
+    background-color: #0F172A;
+    border: #25aceb solid 2px;
+    color: #25aceb;
+    transform: scale(0.9);
+}
+.socials{
+    background-color: #0F172A;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+.con{
+    position: relative;
+    background-color: #0F172A;
+    color: #25aceb;
+    padding: 10px 20px;
+    bottom: 290px;
+    right: 380px;
+    border: 2px solid #25aceb;
+    border-radius: 25px;
+    font-size: 16px;
+    transition: 1.2s;
+}
+.con:hover{
+    background-color: #25aceb;
+    color: white;
+    transform: scale(0.9);
+}
+#home h3{
+    color: blue;
+    padding-bottom: 10px;
+}
+.media{
+    position: relative;
+    color: white;
+    font-size: 20px;
+    gap: 20px;
+    bottom: 230px;
+    right: 680px;
+}
+#about{
+    bottom: 80px;
+    background-color: #0F172A;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+}
+.red{
+    position: relative;
+    left: 18px;
+}
+.abb{
+    display: flex;
+}
+#about h2{
+    left: 18px;
+}
+#about span{
+    color: blue;
+}
+.loc{
+    position: relative;
+    left: 18px;
+}
+.html{
+    color: white;
+}
+.fill{
+    background-color: #2e3035;
+    width: 10rem;
+    height: 5px;
+    border-radius: 20px;
+    align-items: center;
+}
+.track{
+    background-color: #25aceb;
+    border: #25aceb 2px solid;
+    border-radius: 20px;
+    height: 5px;
+}
+#skills{
+    color: white;
+    padding: 20px;
+}
+.fert{
+    display: flex;
+    gap: 10px;
+}
+.erer{color: #25aceb;}
+.save{
+    color: white;
+    align-items: center;
+}
+.all{
+    padding: 20px;
+    display: inline-flex;
+}
+
+.save2 img{
+    width: 40px;
+    height: 40px;
+}
+.save img{
+    width: 40px;
+    height: 40px;
+}
+#Projects{
+    color: white;
+    padding: 20px;
+}
+.text{
+    color: blue;
+}
+.tyu{
+    border-radius: 15px;
+    padding: 5px;
+    width: 150px;
+    background-color: #0F172A;
+    border: #25aceb 2px solid;
+}
+.tyu a{
+    color: white;
+    text-decoration: none;
+}
+.png{
+    border-radius: 15px;
+}
+.fish{
+    border: #25aceb 2px solid;
+    border-radius: 15px;
+    width: 304px;
+}
+.you{
+    padding: 10px;
+}
+#contact{
+    padding: 20px;
+    color: white;
+}
+#contact span{
+ color: blue;
+}
+.send{
+    position: absolute;
+    left: 900px;
+}
+.kly{
+    display: flex;
+}
+.bth{
+    width: 370px;
+    padding: 5px;
+    height: 30px;
+    background-color: blue;
+    color: white;
+    border-radius: 7px;
+}
+.inp{
+    padding: 5px;
+    border-radius: 7px;
+    background-color: #0F172A;
+    font-size: 13px;
+}
+.hr{
+    position: relative;
+    background-color: white;
+    top: 50px;
+    height: 3px;
+    width: 100%;
+}
+.hy{
+    text-align: center;
+    padding-top: 70px;
+}
+.pic{
+    text-align: center;
+}
